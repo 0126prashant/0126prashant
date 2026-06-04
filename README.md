@@ -17,7 +17,7 @@ Full Stack Developer and Team Lead engineering scalable web ecosystems, multi-te
 - **Languages & Core** — JavaScript (ES6+) · TypeScript · Python 3.x · HTML5 · CSS3
 - **Frontend & Mobile** — React.js · Next.js · React Native · Expo · Redux Toolkit · Tailwind CSS · Shadcn UI
 - **Backend & Systems** — Node.js · Express.js · Python Backends · System Design · Multi-Tenant Architectures · Microservices
-- **AI & Data Engineering** — Retrieval-Augmented Generation (RAG) · Autonomous Agents (LangChain)
+- **AI & Data Engineering** — Retrieval-Augmented Generation (RAG) · Autonomous Agents (LangChain) · Claude Sonnet · Gemini
 - **Data & Real-Time** — MongoDB (Atlas) · Redis · Socket.io
 - **Cloud & DevOps** — Docker · Jenkins · Terraform · Azure (Primary) · AWS (Familiar) · GitHub Actions
 - **SEO & Publishing** — Technical SEO · DataForSEO API · JSON-LD · Dynamic Sitemaps · Cloudinary
@@ -27,7 +27,8 @@ Full Stack Developer and Team Lead engineering scalable web ecosystems, multi-te
 ## Strengths & Engineering Highlights
 
 - **Microservices Architecture** — Architected the transition of monolithic Node.js and Python codebases into decoupled, domain-driven microservices, optimizing system modularity and establishing patterns for inter-service communication.
-- **SaaS Architecture & Data Modeling** — Designing secure multi-tenant backends with strict data isolation, dynamic runtime configurations, and robust MongoDB schemas optimized for complex queries.
+- **SaaS Architecture & Advanced RBAC** — Designed secure multi-tenant backends with strict data isolation, dynamic runtime configurations, and a granular, feature-flagged Role-Based Access Control (RBAC) system.
+- **Metered Billing & Token Infrastructure** — Engineered a high-throughput usage billing system featuring real-time AI token debiting and asynchronous batch processing for hourly usage calculations and financial syncing.
 - **Cross-Platform Mobile Development** — Translating complex web architectures into performant mobile experiences using React Native and Expo, contributing to codebases that bridge native mobile functionality with shared backend microservices.
 - **Engineering Leadership** — Team lead managing code quality frameworks, configuring GitHub Actions for CI/CD, spearheading comprehensive peer code reviews, and mentoring junior engineers.
 - **AI Integration** — Designing functional end-to-end RAG pipelines and embedding agentic tool-calling layers natively into application frameworks.
@@ -35,7 +36,7 @@ Full Stack Developer and Team Lead engineering scalable web ecosystems, multi-te
 ---
 
 ## Project Spotlight: Autonomous AI Content & SEO Engine
-Engineered an end-to-end automated publishing pipeline that transforms a single administrative prompt (or legal judgement ID) into fully polished, gated, and SEO-optimized web content.
+Engineered an end-to-end automated publishing pipeline that transforms a single administrative prompt (or legal document ID) into fully polished, gated, and SEO-optimized web content.
 
 - **Dynamic Data Orchestration:** Integrated DataForSEO APIs to autonomously fetch and inject high-volume search keywords into the generation prompt.
 - **Agentic Generation Layers:** Leveraged Claude Sonnet to draft long-form articles and HTML blogs, coupled with Gemini-based image generation, automatically hosted via Cloudinary.
