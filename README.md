@@ -17,7 +17,7 @@ Full Stack Developer and Team Lead engineering scalable web ecosystems, multi-te
 - **Languages & Core** — JavaScript (ES6+) · TypeScript · Python 3.x · HTML5 · CSS3
 - **Frontend & Mobile** — React.js · Next.js · React Native · Expo · Redux Toolkit · Tailwind CSS · Shadcn UI
 - **Backend & Systems** — Node.js · Express.js · Python Backends · System Design · Multi-Tenant Architectures · Microservices
-- **AI & Data Engineering** — Retrieval-Augmented Generation (RAG) · Autonomous Agents (LangChain) · Claude Sonnet · Gemini
+- **AI & Data Engineering** — Retrieval-Augmented Generation (RAG) · Autonomous Agents (LangChain)
 - **Data & Real-Time** — MongoDB (Atlas) · Redis · Socket.io
 - **Cloud & DevOps** — Docker · Jenkins · Terraform · Azure (Primary) · AWS (Familiar) · GitHub Actions
 - **SEO & Publishing** — Technical SEO · DataForSEO API · JSON-LD · Dynamic Sitemaps · Cloudinary
