@@ -1,6 +1,6 @@
 # Prashant Som
 
-### AI-Integrated Full Stack Engineer · MERN & Python · SaaS Architecture
+### Full Stack AI Engineer · RAG & Agentic Systems
 *TypeScript · Python · System Design · LLM Orchestration · Cloud Infrastructure*
 
 [Portfolio](https://0126prashant.github.io/) · [LinkedIn](https://linkedin.com/in/prashant-som-0943b4249/) · [Email](mailto:prashantsom75@gmail.com)
@@ -31,7 +31,6 @@ I am a Full Stack Developer engineering scalable web ecosystems, multi-tenant Sa
 - **Cloud Cost & Infrastructure** — Migrated containerized backend services to Kubernetes (AKS) using Helm and KEDA scale-to-zero autoscaling, identifying and executing a ~33% reduction in monthly cloud compute spend.
 - **Complex Document Processing** — Architected direct-to-cloud (Azure Blob SAS) upload flows with asynchronous Ghostscript-streamed compilation, completely eliminating server OOM crashes on massive file bundles.
 - **Advanced RBAC & Security** — Designed secure multi-tenant backends with strict data isolation, dynamic runtime configurations, and granular, feature-flagged Role-Based Access Control (RBAC) to definitively close privilege-escalation loops.
-- **Development & CI/CD** — Maintained code quality frameworks, spearheaded comprehensive peer code reviews, and orchestrated monorepo deployments within an agile, cross-functional engineering team.
 
 ---
 
@@ -55,7 +54,7 @@ Engineered an end-to-end automated publishing pipeline that transforms a single 
 ## At a glance
 
 ```yaml
-role: Full Stack Developer
+role: Full Stack AI Engineer
 focus: MERN / Python architecture · SaaS scalability · GenAI integrations
 stack: Node.js · Python · React/React Native (Expo) · MongoDB · Azure (AKS) · Docker
 interests: Autonomous AI pipelines · programmatic SEO · cloud cost engineering
